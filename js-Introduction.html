@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Javascript Introduction</h2>
+
+    <p id="content">JavaScript can change HTML content.</p>
+    <p id="style">JavaScript can change the style of an HTML element.</p>
+    <p id="hide">JavaScript can hide HTML elements  .</p>
+    <p id="show" style="display:none">HELLLOOOOOOOOO</p>
+                                                                <!-- Example 1  -->
+        <button type="button" onclick='document.getElementById("content").innerHTML = "Hello JavaScript!"'>Click Me!</button>
+            <br><br><br>
+
+                                                                <!-- Example 2  -->
+            <button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Turn on the light</button>
+                <img id="myImage" src="pic_bulboff.gif" style="width:100    px">
+            <button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Turn off the light</button>
+
+            <br><br><br>                                        <!-- Example 3  -->
+            <button type="button" onclick="document.getElementById('style').style.fontSize='35px'">Click Me!</button>
+                                                              
+            <br><br><br>                                        <!-- Example 4  -->
+            <button type="button" onclick="document.getElementById('hide').style.display='none'">Click Me!</button>
+
+             <br><br><br>                                       <!-- Example 5 -->
+            <button type="button" onclick="document.getElementById('show').style.display='block'">Click Me!</button>
+
+</body>
+</html>
