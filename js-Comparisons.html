@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparisons</title>
+</head>
+<body>
+    
+    h1>JavaScript Comparison</h1>
+    <h2>The == (equal) Operator</h2>
+
+    <p>Assign 5 to x, and display the value of the comparison (x == 8):</p>
+
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+    <p id="demo6"></p>
+    <p id="demo7"></p>
+
+                                            <!-- Comparison Operators Example -->
+    <script>
+         let x = 5;
+            document.getElementById("demo").innerHTML = (x == 8);
+
+        let a = 5;
+            document.getElementById("demo1").innerHTML = (a === 5);
+
+        let b = 5;
+            document.getElementById("demo2").innerHTML = (b != 8);
+
+        let c = 5;
+            document.getElementById("demo3").innerHTML = (c!== 5);
+
+        let d = 5;
+            document.getElementById("demo4").innerHTML = (d > 8);
+
+        let e = 5;
+            document.getElementById("demo5").innerHTML = (e < 8);
+
+        let f = 5;
+            document.getElementById("demo6").innerHTML = (f >= 8);
+
+        let g = 5;
+            document.getElementById("demo7").innerHTML = (g <= 8);
+    </script>
+                                            <!-- String Comparison -->
+
+    <p id="demo8"></p>
+    <p id="demo9"></p>
+
+    <script>
+        let text1 = "A";
+            let text2 = "B";
+                let result = text1 < text2;
+                    document.getElementById("demo8").innerHTML = "Is A less than B? " + result;
+
+        let text3 = "20";
+            let text4 = "5";
+                let result1 = text3< text4;
+                    document.getElementById("demo9").innerHTML = "Is 20 less than 5? " + result1;
+    </script>
+    
+    <p>Input your age and click the button:</p>
+
+    <input id="age" value="18" />
+     <button onclick="myFunction()">Try it</button>
+
+    <p id="demo10"></p>
+
+    <script>
+        function myFunction() {
+            let voteable;
+            let age = Number(document.getElementById("age").value);
+                if (isNaN(age)) {
+                    voteable = "Input is not a number";
+                        } else {
+                            voteable = (age < 18) ? "Too young" : "Old enough";
+                                    }
+                                        document.getElementById("demo10").innerHTML = voteable + " to vote";
+                                            }
+    </script>
+
+</body>
+</html>

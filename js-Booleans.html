@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booleans</title>
+</head>
+<body>
+                                                      <!-- Boolean Examples -->
+    <h1>JavaScript Boolean</h1>
+    <h2>Use Case: Equality</h2>
+
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+
+
+    <script>
+         let x = 5;
+             document.getElementById("demo").innerHTML = (x == 8);
+
+        const hour = new Date().getHours(); 
+            let greeting;
+
+        if (hour < 18) {
+             greeting = "Good day!";
+                 } else {
+                        greeting = "Good evening!";
+                 }
+                            document.getElementById("demo1").innerHTML = greeting;
+
+        let text = "";
+        let i = 1;
+
+        while (i < 10) {
+        text += i;
+        i++;
+        }
+            document.getElementById("demo2").innerHTML = text;
+
+            document.getElementById("demo3").innerHTML =
+                "100 is " + Boolean(100) + "<br>" +
+                    "3.14 is " + Boolean(3.14) + "<br>" +
+                       "-15 is " + Boolean(-15) + "<br>" +
+                           '"Hello" is ' + Boolean("Hello") + "<br>" +
+                                "'false' is " + Boolean('false') + "<br>" +
+                                     "(1 + 7 + 3.14) is " + Boolean(1 + 7 + 3.14);
+
+                                  
+        let a = false;
+        let b = new Boolean(false);
+            document.getElementById("demo4").innerHTML = typeof a + "<br>" + typeof b;
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers</title>
+</head>
+<body>
+    
+    <h2>JavaScript Numbers</h2>
+    <p>Numbers can be written with or without decimals:</p>
+
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <p id="demo3"></p>
+
+    <script>
+        let x = 3.14;
+          let y = 3;
+             document.getElementById("demo").innerHTML = x + "<br>" + y;
+
+
+        let a = 123e5;
+          let b = 123e-5;
+             document.getElementById("demo1").innerHTML = x + "<br>" + b;
+
+        let c = 999999999999999;
+          let d = 9999999999999999;
+              document.getElementById("demo2").innerHTML = x + "<br>" + d;
+         </script>
+
+    
+         <p>Floating point arithmetic is not always 100% accurate:</p>
+        <p id="demo4"></p>
+        <p>But it helps to multiply and divide:</p>
+        <p id="demo5"></p>
+        <p id="demo6"></p>
+
+    <script>
+        let e = 0.2 + 0.1;
+              document.getElementById("demo4").innerHTML = "0.2 + 0.1 = " + e;
+
+        let f = (0.2*10 + 0.1*10) / 10;
+              document.getElementById("demo5").innerHTML = "0.2 + 0.1 = " + f;
+
+        let g = "100";
+            let h = "10";
+                let i = g / h;   
+                    document.getElementById("demo6").innerHTML = i;
+    </script>
+
+                                        <!-- NaN  -->
+      <p>A number divided by a non-numeric string becomes NaN (Not a Number):</p>
+        <p id="demo7"></p>
+        <p id="demo8"></p>
+
+    <script>
+        document.getElementById("demo").innerHTML = 100 / "Apple";
+
+
+        let j = 100 / "Apple";
+            document.getElementById("demo8").innerHTML = isNaN(j);
+    </script>
+
+
+                                       <!-- Infinity -->
+
+    <p id="demo9"></p>
+    <p id="demo10"></p>
+    <p id="demo11"></p>
+    
+
+    <script>
+        let myNumber = 2; 
+             let txt = "";
+                 while (myNumber != Infinity) {
+                    myNumber = myNumber * myNumber;
+                         txt = txt + myNumber + "<br>";
+                            }
+                                document.getElementById("demo9").innerHTML = txt;
+                            
+        let k = 2/0;
+            let l = -2/0;
+                document.getElementById("demo10").innerHTML = x + "<br>" + l;
+
+                document.getElementById("dem11").innerHTML = typeof Infinity;   
+    </script>
+
+
+    
+<p id="demo12"></p>
+
+    <script>
+        let myNumber2 = 32;
+            document.getElementById("demo12").innerHTML =
+                "Decimal 32 = " + "<br><br>" + 
+                    "Hexatrigesimal (base 36): " + myNumber.toString(36) + "<br>" +
+                        "Duotrigesimal (base 32): " + myNumber.toString(32) + "<br>" +
+                            "Hexadecimal (base 16): " + myNumber.toString(16) + "<br>" +
+                                "Duodecimal (base 12): " + myNumber.toString(12) + "<br>" +
+                                    "Decimal (base 10): " + myNumber.toString(10) + "<br>" +
+                                        "Octal (base 8): " + myNumber.toString(8) + "<br>" +
+                                            "Binary (base 2): " + myNumber.toString(2);
+    </script>
+
+</body>
+</html>

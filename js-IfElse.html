@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IfElse</title>
+</head>
+<body>
+    
+    <h1>JavaScript if</h1>
+    <p id="demo">Good Evening!</p>
+    <p id="demo1"></p>
+
+    <script>
+                                                 // If Statement
+        if (new Date().getHours() < 18) {
+        document.getElementById("demo").innerHTML = "Good day!";
+    }
+
+    const hour = new Date().getHours(); 
+    let greeting;
+                                                // Else Statement
+    if (hour < 18) {
+        greeting = "Good day";
+            } else {
+                 greeting = "Good evening";
+                      }
+        document.getElementById("demo1").innerHTML = greeting;
+    </script>
+
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+                                                <!-- Else If Examples -->
+    <script>
+        const hour1 = new Date().getHours(); 
+        let greeting1;
+
+    if (hour1 < 18) {
+         greeting = "Good day";
+             } else {
+                greeting1 = "Good Evening!!!";
+                    }
+          document.getElementById("demo2").innerHTML = greeting1;
+
+        const time2 = new Date().getHours();
+            let greeting2;
+                if (time2 < 10) {
+                    greeting2 = "Good morning";
+                        } else if (time2 < 20) {
+                                greeting2 = "Good day";
+                                    } else {
+                                        greeting2 = "Good evening";
+                                             }
+                                                document.getElementById("demo3").innerHTML = greeting2;
+
+        let text;
+            if (Math.random() < 0.5) {
+                text = "<a href='https://w3schools.com'>Visit W3Schools</a>";
+                    } else {
+                        text = "<a href='https://wwf.org'>Visit WWF</a>";
+                            }
+                                document.getElementById("demo4").innerHTML = text;
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String</title>
+</head>
+<body>
+                                                        <!-- String Examples -->
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p>The length of the string is:</p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+
+    <script>
+    
+        let text = "John Doe";  
+        document.getElementById("demo").innerHTML = text;
+
+
+        let carName1 = "Volvo XC60";
+             let carName2 = 'Volvo XC60'; 
+
+        document.getElementById("demo1").innerHTML =
+        carName1 + " " + carName2; 
+
+
+        let answer1 = "It's alright";
+             let answer2 = "He is called 'Johnny'";
+                 let answer3 = 'He is called "Johnny"'; 
+
+                 document.getElementById("demo2").innerHTML =
+            answer1 + "<br>" + answer2 + "<br>" + answer3; 
+
+            let text2 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                document.getElementById("demo3").innerHTML = text.length;
+
+            let text3 = "We are the so-called \"Vikings\" from the north.";
+                 document.getElementById("demo4").innerHTML = text3; 
+    </script>
+
+</body>
+</html>
